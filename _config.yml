@@ -12,6 +12,7 @@ show_downloads: false
 git_branch: "main"
 wiki_folder: "wiki"
 search_engine: "js"
+baseurl: "/JustAnotherWitcheryRemakeWiki"
 
 markdown: kramdown
 highlighter: rouge

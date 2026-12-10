@@ -37,7 +37,7 @@ Mutandis is created by brewing ingredients in a **Witches' Cauldron**:
 
 - **1x Mandrake Root** + **1x Exhale of the Horned One** + **1x Egg** ➜ **4x Mutandis**
 
-<img src="/images/recipes/items/mutandis_recipe.png">
+<img src="{{ '/images/recipes/items/mutandis_recipe.png' | relative_url }}" alt="Mutandis Cauldron Recipe">
 
 ---
 
