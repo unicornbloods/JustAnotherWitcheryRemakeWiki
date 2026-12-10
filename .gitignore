@@ -1,0 +1,12 @@
+# Jekyll output & local gems
+_site/
+.jekyll-cache/
+.jekyll-metadata
+vendor/
+.bundle/
+
+# IDE & Editor files
+.idea/
+.obsidian/
+*.swp
+*.tmp

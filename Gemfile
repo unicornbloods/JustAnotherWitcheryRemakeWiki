@@ -1,0 +1,13 @@
+source "https://rubygems.org"
+
+gem "jekyll", "~> 4.3"
+gem "jekyll-remote-theme"
+gem "jekyll-optional-front-matter"
+gem "jekyll-readme-index"
+gem "jekyll-default-layout"
+gem "jekyll-titles-from-headings"
+gem "jekyll-relative-links"
+gem "jekyll-sitemap"
+gem "jemoji"
+gem "rexml"
+gem "webrick"
