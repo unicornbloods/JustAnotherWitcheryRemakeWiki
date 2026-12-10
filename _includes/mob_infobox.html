@@ -1,0 +1,27 @@
+<div style="float: right; width: 256px; background: #262626; border: 1px solid #444; border-radius: 8px; padding: 14px; margin: 0 0 15px 20px; box-shadow: 0 4px 8px rgba(0,0,0,0.3);">
+    <div style="margin: 0 0 10px 0; padding-bottom: 6px; border-bottom: 1px solid #444; text-align: center; color: #fff; font-size: 1.1em; font-weight: bold;">
+        {{ include.title }}
+    </div>
+    <div style="background: #1a1a1a; border-radius: 6px; padding: 12px; text-align: center; margin-bottom: 12px;">
+        <img src="{{ include.image | relative_url }}" alt="{{ include.title }}"
+             style="width: include.width; height: include.height; image-rendering: pixelated; display: block; margin: 0 auto;"/>
+    </div>
+    {% if include.type %}
+    <div style="display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-top: 1px solid #383838; font-size: 0.9em;">
+        <span style="font-weight: bold; color: #bbb;">Type</span>
+        <span style="color: #eee;">{{ include.type }}</span>
+    </div>
+    {% endif %}
+    {% if include.health %}
+    <div style="display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-top: 1px solid #383838; font-size: 0.9em;">
+        <span style="font-weight: bold; color: #bbb;">Health</span>
+        <span style="color: #eee;">{{ include.health }}</span>
+    </div>
+    {% endif %}
+    {% if include.damage %}
+    <div style="display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-top: 1px solid #383838; font-size: 0.9em;">
+        <span style="font-weight: bold; color: #bbb;">Damage</span>
+        <span style="color: #eee;">{{ include.damage }}</span>
+    </div>
+    {% endif %}
+</div>
